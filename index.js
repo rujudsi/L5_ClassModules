@@ -8,3 +8,6 @@ students.forEach((student) => student.show());
 
 console.log('copy() вернул ту же ссылку:', ivanov.copy() === ivanov);
 console.log('clone() вернул новый объект:', PartTimeStudent.clone(ivanov) === ivanov);
+
+// для демонстрации в консоли браузера (на работу класса не влияет)
+window.students = students;
